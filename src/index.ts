@@ -171,7 +171,7 @@ async function processImage(url: string, index: number) {
     }
 
     const ext = format === "png" ? "png" : "jpg";
-    const path = `${outputDir}/seal_${index}.${ext}`;
+    const path = `${outputDir}/seal_${index + 1}.${ext}`;
 
     if (format === "png") {
       await image.png().toFile(path);
