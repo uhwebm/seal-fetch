@@ -1,0 +1,15 @@
+{
+  "name": "seal-fetch",
+  "version": "1.1.0",
+  "bin": {
+    "seal-fetch": "./dist/index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "sharp": "^0.34.5"
+  }
+}
